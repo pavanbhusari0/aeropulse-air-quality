@@ -1,26 +1,3 @@
-plugins = []
-headers = []
-redirects = []
-
-[functions]
-
-  [functions."*"]
-
 [build]
-publish = "C:\\Users\\Administrator\\.gemini\\antigravity\\scratch\\urban-air-quality-assistant"
-publishOrigin = "config"
-base = "C:\\Users\\Administrator\\.gemini\\antigravity\\scratch\\urban-air-quality-assistant"
-
-  [build.environment]
-
-  [build.processing]
-
-    [build.processing.css]
-
-    [build.processing.html]
-
-    [build.processing.images]
-
-    [build.processing.js]
-
-  [build.services]
+  # Static site with no build step; serve files from the repository root.
+  publish = "."
